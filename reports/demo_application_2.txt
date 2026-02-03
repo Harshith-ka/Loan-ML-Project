@@ -1,0 +1,22 @@
+LOAN APPLICATION SUMMARY
+Case ID: LP-IND-4410
+Date: 2026-01-27
+
+APPLICANT PROFILE:
+- Name: Priya Patel
+- Gender: Female
+- Married: No
+- Education: Not Graduate
+- Dependents: 0
+- Employment: Self-Employed
+
+FINANCIAL DETAILS:
+- Monthly Income: ₹ 42,000
+- Co-Applicant Income: ₹ 0
+- Credit History: Poor (Score: 520)
+- Property Area: Rural
+
+LOAN REQUEST:
+- Requested Amount: ₹ 1,20,000
+- Term: 120 Months
+- Purpose: Small Business Expansion

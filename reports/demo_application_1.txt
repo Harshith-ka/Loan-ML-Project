@@ -1,0 +1,22 @@
+LOAN APPLICATION SUMMARY
+Case ID: LP-IND-9022
+Date: 2026-01-27
+
+APPLICANT PROFILE:
+- Name: Rahul Sharma
+- Gender: Male
+- Married: Yes
+- Education: Graduate
+- Dependents: 1
+- Employment: Salaried
+
+FINANCIAL DETAILS:
+- Monthly Income: ₹ 75,000
+- Co-Applicant Income: ₹ 25,000
+- Credit History: Good (Score: 780)
+- Property Area: Semiurban
+
+LOAN REQUEST:
+- Requested Amount: ₹ 4,50,000
+- Term: 240 Months
+- Purpose: Home Construction
